@@ -11,11 +11,11 @@
 
 ## DMS<sup>3</sup> Release News
 
-- [New for Release 1.4.2](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-release-1.4.2)
-- [New for Release 1.4.1](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#new-for-release-141)
-    - [DMSMail](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#dms3mail)
-    - [DMSDashboard](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#dms3dashboard)
-    - [DMSServer & DMSClient](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#dms3server--dms3client)
+- [New for Release 1.4.2](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.2)
+- [New for Release 1.4.1](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.1)
+    - [DMSMail](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.1)
+    - [DMSDashboard](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.1)
+    - [DMSServer & DMSClient](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.1)
 
 ## Installation
 
