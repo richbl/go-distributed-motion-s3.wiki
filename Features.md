@@ -1,5 +1,4 @@
-
-### **DMS<sup>3</sup>Client**, **DMS<sup>3</sup>Server**, and **DMS<sup>3</sup>Dashboard** Features
+## **DMS<sup>3</sup>Client**, **DMS<sup>3</sup>Server**, and **DMS<sup>3</sup>Dashboard** Features
 
 - Support for the **DMS<sup>3</sup>Dashboard** component, allowing for the easy, visual monitoring of all **DMS<sup>3</sup>Client** devices managed by a **DMS<sup>3</sup>Server** component
     - Mobile first, responsive, web-based design
@@ -19,7 +18,7 @@
     - IPv6 protocol support [planned]
 - Bluetooth user proxy sensing (using RSSI, L2CAP, or similar) [planned]
 
-### **DMS<sup>3</sup>Mail** Features
+## **DMS<sup>3</sup>Mail** Features
 
 - Developed for use exclusively with [Motion](https://motion-project.github.io/ "Motion"), **DMS<sup>3</sup>Mail** is an automated, real-time email notification service triggered by [Motion](https://motion-project.github.io/ "Motion")-generated detection events
 
@@ -30,7 +29,7 @@
         - INFO, ERROR, FATAL, and DEBUG log levels
         - Persist logs to file or send to STDOUT (terminal)
 
-### Motion Detection Application Support
+## Motion Detection Application Support
 
 While **DMS<sup>3</sup>** is primarily responsible for monitoring user proxies and determining when to enable or disable the surveillance system, *it alone does not manage the processing of video stream data*. That complex real-time task is left to motion detection libraries/applications which can be integrated directly into **DMS<sup>3</sup>**.
 
@@ -42,7 +41,7 @@ While **DMS<sup>3</sup>** is primarily responsible for monitoring user proxies a
 
     - [OpenCV](http://opencv.org/ "Open Source Computer Vision Library") support is highly anticipated, but still experimental, though the current **DMS<sup>3</sup>** codebase cleanly abstracts away any specific motion detection application dependencies so it is anticipated to be a very straightforward integration
 
-### Support for "Smart" and "Less Smart" Device Clients
+## Support for "Smart" and "Less Smart" Device Clients
 
 **DMS<sup>3</sup>** is designed to utilize intelligent IoT devices, called **Smart Device Clients (SDCs)**, while still supporting less intelligent, single-purpose devices, called **Less Smart Device Clients (LSDCs)**.
 
