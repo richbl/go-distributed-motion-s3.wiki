@@ -9,7 +9,7 @@
 - [Requirements](https://github.com/richbl/go-distributed-motion-s3/wiki/Requirements)
 
 
-## DMS<sup>3</sup> Release News
+## DMS<sup>3</sup> Release Notes
 
 - [New for Release 1.4.2](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.2)
 - [New for Release 1.4.1](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News-for-1.4.1)
