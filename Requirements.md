@@ -13,7 +13,7 @@
     - [ping](http://en.wikipedia.org/wiki/Ping_(networking_utility) "ping"): ICMP network packet echo/response tool
     - [pkill](https://en.wikipedia.org/wiki/Pkill "pkill"): globally search a regular expression and send signals to a process
 
-### Discussion: Wifi MAC Randomization Techniques
+## Discussion: Wifi MAC Randomization Techniques
 
 At its core, **DMS<sup>3</sup>** sensing relies on the concept of a *user proxy*. In this context, *a user proxy is any device representing a user that can be sensed on a home network*. A smartphone is an excellent user proxy, assuming that a user's smartphone is active on the home network when the user is "at home," and drops from the network when the user leaves and is then "not at home." **DMS<sup>3</sup>** performs this sensing by searching the end user's network for MAC addresses registered during the configuration of the **DMS<sup>3</sup>Server** component (in the `dms3server.toml` file).
 
