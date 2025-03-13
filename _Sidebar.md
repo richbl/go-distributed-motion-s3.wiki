@@ -17,6 +17,20 @@
     - [DMSDashboard](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#dms3dashboard)
     - [DMSServer & DMSClient](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-News#dms3server--dms3client)
 
+## Installation
+
+- [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki/Overview)
+
+1. [Download the DMS<sup>3</sup>  Project](https://github.com/richbl/go-distributed-motion-s3/wiki/Download-the-DMS3-Project)
+1. [Compile the DMS<sup>3</sup> Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Compile-the-DMS3-Components)
+1. [Configure the **DMS<sup>3</sup>** Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Configure-the-DMS3-Components)
+1. [Install the **DMS<sup>3</sup>** Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Install-the-DMS3-Components)
+1. [Run the **DMS<sup>3</sup>** Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Run-the-DMS3-Components)
+1. [Configuration Testing & Troubleshooting](https://github.com/richbl/go-distributed-motion-s3/wiki/Configuration-Testing-and-Troubleshooting)
+
+- [Appendix A: Managing Motion Capture Files](https://github.com/richbl/go-distributed-motion-s3/wiki/Appendix-A-Managing-Motion-Capture-Files)
+- [Appendix B: Running **DMS<sup>3</sup>** with Less Smart Device Clients (LSDCs)](https://github.com/richbl/go-distributed-motion-s3/wiki/Appendix-B-Running-DMS3-with-Less-Smart-Device-Clients)
+
 ## FAQ
 
 - [Frequently Asked Questions](https://github.com/richbl/go-distributed-motion-s3/wiki/FAQ)
