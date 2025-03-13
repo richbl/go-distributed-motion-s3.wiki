@@ -2,7 +2,7 @@
 
 - [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki)
 - [Features](https://github.com/richbl/go-distributed-motion-s3/wiki/features)
-- [Rationale](https://github.com/richbl/go-distributed-motion-s3/wiki/rationale)
+- [Use Cases](https://github.com/richbl/go-distributed-motion-s3/wiki/Use-Cases)
 
 ## DMS<sup>3</sup> Release News
 
