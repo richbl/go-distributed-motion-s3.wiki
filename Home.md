@@ -1,3 +1,11 @@
-== UNDER CONSTRUCTION! RUN AWAY! ==
+## What Is **DMS<sup>3</sup>**?
 
-Welcome to the go-distributed-motion-s3 wiki!
+**Distributed Motion Surveillance Security System (DMS<sup>3</sup>)** is a [Go-based](https://golang.org/ "Go") application that integrates third-party open-source motion detection applications (*e.g.*, the [Motion](https://motion-project.github.io/ "Motion") motion detection software package, or [OpenCV](http://opencv.org/ "OpenCV"), the Open Source Computer Vision Library) into an automated distributed motion surveillance system that:
+
+- Using a local network, wirelessly senses when someone is "at home" and when someone is "not at home" and automatically enables or disables the surveillance system
+- Through the **DMS<sup>3</sup>Server**, the system coordinates video stream processing, reporting, and user notification to participating device clients (*e.g.*, a Raspberry Pi or similar) running the **DMS<sup>3</sup>Client** component which:
+    - Greatly minimizes network congestion, particularly during high-bandwidth surveillance events of interest
+    - Better utilizes device client CPU/GPU processing power: keeping stream processing on-board and distributed around the network
+- Optionally, **DMS<sup>3</sup>Clients** can generate email reports for events of interest containing images or video using the available **DMS<sup>3</sup>Mail** component
+- Optionally, the **DMS<sup>3</sup>Server** can display the current state of all reporting **DMS<sup>3</sup>Clients** visually through the use of the **DMS<sup>3</sup>Dashboard** component
+- Works cooperatively with "less smart" device clients such as IP cameras (wired or WiFi), webcams, and other USB camera devices
