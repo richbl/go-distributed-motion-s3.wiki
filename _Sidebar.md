@@ -1,4 +1,4 @@
-# Dog
+# Distributed Motion Surveillance Security System (DMS<sup>3</sup>)
 
 ## Installation
 
