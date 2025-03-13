@@ -1,4 +1,6 @@
-## Home
+# Home
+
+## Installation
 
 - [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki)
 - [Features](https://github.com/richbl/go-distributed-motion-s3/wiki/features)
