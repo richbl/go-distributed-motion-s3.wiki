@@ -1,4 +1,4 @@
-### New for Release 1.4.2
+## New for Release 1.4.2
 
 This release makes several minor security, component, and environment updates, including:
 
@@ -10,11 +10,11 @@ This release makes several minor security, component, and environment updates, i
     - Changed the subject line in motion surveillance event emails to make it easier to identify the **DMS<sup>3</sup>Client**
     - Changed the list order of information presented in event emails
 
-### New for Release 1.4.1
+## New for Release 1.4.1
 
 Much has changed over the past 4+ years since the 1.3.1 release of **DMS<sup>3</sup>**, so this release has focused on upgrades and improvements to make the **DMS<sup>3</sup>** surveillance security system that so many have relied upon even more efficient, stable, and secure.
 
-### **DMS<sup>3</sup>Mail**
+## **DMS<sup>3</sup>Mail**
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/10182110/150719391-a562ac4a-154e-4dad-b4bc-6c88f4d2b425.png" alt="DMS3Mail Event">
@@ -27,7 +27,7 @@ Much has changed over the past 4+ years since the 1.3.1 release of **DMS<sup>3</
         - **NEW!** The percentage of changes (in pixels) is now provided, thanks to a new *GetImageDimensions()* routine that provides image details as **DMS<sup>3</sup>Mail** processes the security event in real-time.
         - As part of this new progressive email template, email "dark mode" is now handled automatically, making it easier to view email on disparate mobile platforms
 
-### **DMS<sup>3</sup>Dashboard**
+## **DMS<sup>3</sup>Dashboard**
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/10182110/150717902-8eca508a-f107-4b24-87e6-022dde20196a.png" alt="DMS3Dashboard Display">
@@ -65,7 +65,7 @@ New for this release are the following additional configuration options for **DM
     - Kernel release (*e.g.,* 5.10.63-v7+)
 - **NEW!** Various additional upgrades to the dashboard HTML template, including revisions to the template display, and updates to use the new **DMS<sup>3</sup>** logo in the template header
 
-### **DMS<sup>3</sup>Server** & **DMS<sup>3</sup>Client**
+## **DMS<sup>3</sup>Server** & **DMS<sup>3</sup>Client**
   
 - Both of these **DMS<sup>3</sup>** components received a significant upgrade that includes:
     - A revision to the **DMS<sup>3</sup>** component codebase, moving from [Go 1.8 to Go 1.17](https://go.dev/doc/devel/release), bringing with this language release update numerous new low-level packages, platform performance optimizations, and security enhancements
