@@ -4,6 +4,8 @@
 - [Features](https://github.com/richbl/go-distributed-motion-s3/wiki/features)
 - [Rationale](https://github.com/richbl/go-distributed-motion-s3/wiki/rationale)
 
+## DMS<sup>3</sup> Release News
+
 ## Requirements
 
 - [Hardware Requirements](https://github.com/richbl/go-distributed-motion-s3/wiki/hardware-requirements)
