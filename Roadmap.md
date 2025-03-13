@@ -1,1 +1,3 @@
-Future enhancements and feature requests are now available via the [Github Project page for this repository](https://github.com/users/richbl/projects/2).
+Check out our ever-changing roadmap on the [DMS<sup>3</sup> Roadmap Board](https://github.com/richbl/go-distributed-motion-s3/projects/1).
+
+We're always looking for your input and ideas, so please let us know how you'd like to improve **DMS<sup>3</sup>**.
