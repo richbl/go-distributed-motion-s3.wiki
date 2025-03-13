@@ -1,46 +1,57 @@
-## **DMS<sup>3</sup>Server** Operation
 
-The **DMS<sup>3</sup>Server** component is responsible for signaling the logic of enabling/disabling the video surveillance system to all device client endpoints. That is, the **DMS<sup>3</sup>Server** sends either a `Start` or a `Stop` message to all **DMS<sup>3</sup>** device clients configured with a **DMS<sup>3</sup>Client** component, listening on the network.
+### **DMS<sup>3</sup>Client**, **DMS<sup>3</sup>Server**, and **DMS<sup>3</sup>Dashboard** Features
 
-**DMS<sup>3</sup>Server** does this by periodically scanning the network for the existence of one or more registered user proxies. These proxy devices can be anything that exposes their MAC address on the network (*e.g.,* a mobile phone on a home LAN). If that device is found on the network, it's assumed that "someone is home" and so **DMS<sup>3</sup>Server** sends out a `Stop` message to all participating device clients, and their respective motion detection application is subsequently stopped (if currently running).
+- Support for the **DMS<sup>3</sup>Dashboard** component, allowing for the easy, visual monitoring of all **DMS<sup>3</sup>Client** devices managed by a **DMS<sup>3</sup>Server** component
+    - Mobile first, responsive, web-based design
+    - Uses [Go's HTML templating package](https://pkg.go.dev/html/template) to simplify Go/HTML integration
+    - Easily integrate 3rd-party configurable HTML website templates
 
-If that user proxy (or multiple proxies) is then no longer found on the network, it's assumed that "nobody is home", and the **DMS<sup>3</sup>Server** sends out a `Start` message to all participating device clients, and the motion detection application on that client is started (if currently stopped). Similar logic is used in the reverse case: when a user proxy is once again "back home," the motion detection application of each device client is signalled to `Stop`.
+- Automated starting/stopping of any number of motion detection applications installed on smart device clients (*e.g.*, the [Motion](https://motion-project.github.io/ "Motion") motion detector software package) based on the presence/absence of user proxy devices
 
-Alternatively, the *Always On* feature instead uses the time of day to enable/disable the surveillance system (effectively overriding the presence/absence of user proxies). The **DMS<sup>3</sup>Server** will look at the time range specified, and if the current time falls between the time range, the motion detection application of all client devices will be started. Once the current time falls outside of the specified time range, the motion detection application for each device client is then stopped.
+- *Always On* feature starts/stops the motion detection application based on time-of-day (*e.g*., can enable video surveillance during nighttime or specific holiday hours)
+- Device clients can be custom-configured to process and respond to surveillance events independently and uniquely (*e.g.*, an outdoor IR camera device only sends email during nighttime hours)
+- Optionally play separate audio file(s) on surveillance system enable and disable
+- Configurable event logging
+    - INFO, ERROR, FATAL, and DEBUG log levels
+    - Persist logs to file or send to STDOUT (terminal)
+- [MAC](http://en.wikipedia.org/wiki/MAC_address "MAC address") (Layer 2) address sensing
+    - IPv4 protocol support
+    - IPv6 protocol support [planned]
+- Bluetooth user proxy sensing (using RSSI, L2CAP, or similar) [planned]
 
-## **DMS<sup>3</sup>Client** Operation
+### **DMS<sup>3</sup>Mail** Features
 
-### Running on Smart Device Clients (SDCs)
+- Developed for use exclusively with [Motion](https://motion-project.github.io/ "Motion"), **DMS<sup>3</sup>Mail** is an automated, real-time email notification service triggered by [Motion](https://motion-project.github.io/ "Motion")-generated detection events
 
-The **DMS<sup>3</sup>Client** component runs on each configured smart device client endpoint, and is responsible for starting/stopping its locally installed motion detection application. The **DMS<sup>3</sup>Client** does this by periodically listening to the configured **DMS<sup>3</sup>Server** at the pre-configured IP address and port (network socket address). When the **DMS<sup>3</sup>Client** receives a change in motion detection application state, it either starts or stops its locally-installed motion detection application.
+    - Fully configurable email message subject, body, *etc.* using the excellent [Cerberus](https://github.com/TedGoas/Cerberus) responsive HTML email template
+    - Optionally attach an event image or video to an email message
+    - SMTP-support for compatibility with most web-mail services (*e.g.*, [Gmail](http://gmail.com "Google Gmail"))
+    - Configurable event logging
+        - INFO, ERROR, FATAL, and DEBUG log levels
+        - Persist logs to file or send to STDOUT (terminal)
 
-### Running with Less Smart Device Clients (LSDCs)
+### Motion Detection Application Support
 
-In instances where the device client is "less smart" and unable to process motion detection in local video streams, an LSDC instead passes motion detection processing to a **DMS<sup>3</sup>Client** proxy. Multiple LSDCs can be served by a single **DMS<sup>3</sup>Client** proxy. This proxy is then responsible for the operations of a typical **DMS<sup>3</sup>Client**.
+While **DMS<sup>3</sup>** is primarily responsible for monitoring user proxies and determining when to enable or disable the surveillance system, *it alone does not manage the processing of video stream data*. That complex real-time task is left to motion detection libraries/applications which can be integrated directly into **DMS<sup>3</sup>**.
 
-## **DMS<sup>3</sup>Client** / **DMS<sup>3</sup>Server** Work Flow
+- Support for the [Motion](https://motion-project.github.io/ "Motion") motion detector software package
 
-Operationally, the **DMS<sup>3</sup>Server** and all **DMS<sup>3</sup>Client** device clients work together to establish a synchronized security surveillance state across all endpoints:
+    - Movement detection support of video devices. See [this list](https://github.com/Motion-Project/motion/wiki/Supported-hardware "Device Compatibility") for video device compatibility. Note that **DMS<sup>3</sup>** was developed and tested using smart device clients running [Motion](https://motion-project.github.io/ "Motion") with native camera support (*e.g.*, a Raspberry Pi with an on-board camera module)
 
-- **DMS<sup>3</sup>Server**: usually configured as a daemon running on a central server, walks a logic tree whenever a client connects (or re-connects) to the server. **DMS<sup>3</sup>Server** is responsible for answering the question *"should the surveillance system be enabled or disabled right now?"*
-- **DMS<sup>3</sup>Client**: usually configured as a daemon that runs on each of the participating smart device clients, a **DMS<sup>3</sup>Client** regularly polls (at a configurable interval) the **DMS<sup>3</sup>Server**, and receives from the **DMS<sup>3</sup>Server** the current motion detection application state (called `MotionDetectorState`), that is, whether the locally installed motion detection application should be started or stopped
+- Support for the [OpenCV](http://opencv.org/ "Open Source Computer Vision Library") Library [planned]
 
-The activity diagram below shows the work flow of these two components:
+    - [OpenCV](http://opencv.org/ "Open Source Computer Vision Library") support is highly anticipated, but still experimental, though the current **DMS<sup>3</sup>** codebase cleanly abstracts away any specific motion detection application dependencies so it is anticipated to be a very straightforward integration
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/10182110/150865977-cd236155-923a-47de-9d76-ff2052b3c11d.png" alt="DMS3 Activity Diagram">
-</p>
+### Support for "Smart" and "Less Smart" Device Clients
 
-## **DMS<sup>3</sup>Mail** Operation
+**DMS<sup>3</sup>** is designed to utilize intelligent IoT devices, called **Smart Device Clients (SDCs)**, while still supporting less intelligent, single-purpose devices, called **Less Smart Device Clients (LSDCs)**.
 
-When using [Motion](https://motion-project.github.io/ "Motion"), **DMS<sup>3</sup>Mail** is a feature written for **DMS<sup>3</sup>** that allows for the creation and sending an email whenever a valid capture event is triggered in [Motion](https://motion-project.github.io/ "Motion"). **DMS<sup>3</sup>Mail** is very tightly integrated into [Motion](https://motion-project.github.io/ "Motion"), where image and video capture events are identified, analyzed, and processed. **DMS<sup>3</sup>Mail** is triggered by the  [`on_picture_save`](https://motion-project.github.io/motion_config.html#on_picture_save) and the [`on_movie_end`](https://motion-project.github.io/motion_config.html#on_movie_end) commands in [Motion](https://motion-project.github.io/ "Motion").
+- **DMS<sup>3</sup> Smart Device Clients (SDCs)** are hardware devices capable of processing local video streams for motion detection on-board, with dedicated hardware. Most computers and smaller single board computers (IoT SBCs) would be classed as smart device clients, including:
+    - Raspberry PIs (**DMS<sup>3</sup>** was tested with the RaspPi Model 2, Model 3, and Pi Zero W) with a configured on-board camera module
+    - Any IoT single board computer (SBC) capable of running a Unix-like operating system
+    - Personal computers with a camera and wired or wireless (WiFi) connectivity
 
-> **Note:** the optional **DMS<sup>3</sup>Mail** component is called by neither **DMS<sup>3</sup>Client** nor **DMS<sup>3</sup>Server**. Instead, **DMS<sup>3</sup>Mail** is called directly by the [Motion](https://motion-project.github.io/ "Motion") motion detection application.
+- **DMS<sup>3</sup> Less Smart Device Clients (LSDCs)** are hardware devices--typically purpose-built--unable to process motion detection video streams locally. These devices usually generate raw real-time video data, which is then sent, consumed and processed by an external device(s), oftentimes wirelessly across a network. Some examples of LSDCs include:
 
-The syntax for these [Motion](https://motion-project.github.io/ "Motion") commands are:
-
-```text
-<on_picture_save|on_movie_end> <absolute path to dms3mail> -pixels=%D -filename=%f
-```
-
-Once configured, **DMS<sup>3</sup>Mail** will respond to these two [Motion](https://motion-project.github.io/ "Motion") event [hooks](http://en.wikipedia.org/wiki/Hooking "Hooking"), and an email will be generated and sent out with an image file or video clip capturing the surveillance event of interest.
+    - IP cameras (*e.g.*, the [Nest Cam](https://nest.com/cameras/ "Google Nest")), either wired or wireless
+    - Webcams, typically using USB connections and run from a laptop or desktop computer
