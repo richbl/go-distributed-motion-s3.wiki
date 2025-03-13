@@ -19,7 +19,7 @@
 
 ## Installation
 
-- [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki/Overview)
+- [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki/Installation-Overview)
 
 1. [Download the DMS<sup>3</sup>  Project](https://github.com/richbl/go-distributed-motion-s3/wiki/Download-the-DMS3-Project)
 1. [Compile the DMS<sup>3</sup> Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Compile-the-DMS3-Components)
