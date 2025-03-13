@@ -1,9 +1,9 @@
 # Distributed Motion Surveillance Security System (DMS<sup>3</sup>)
 
 - [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki)
+- [Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Components)
 - [Features](https://github.com/richbl/go-distributed-motion-s3/wiki/features)
 - [Use Cases](https://github.com/richbl/go-distributed-motion-s3/wiki/Use-Cases)
-- [Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Components)
 - [Architecture](https://github.com/richbl/go-distributed-motion-s3/wiki/Architecture)
 - [How DMS<sup>3</sup> Works](https://github.com/richbl/go-distributed-motion-s3/wiki/How-DMS3-Works)
 - [Requirements](https://github.com/richbl/go-distributed-motion-s3/wiki/Requirements)
