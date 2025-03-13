@@ -1,7 +1,5 @@
 # Distributed Motion Surveillance Security System (DMS<sup>3</sup>)
 
-## Installation
-
 - [Overview](https://github.com/richbl/go-distributed-motion-s3/wiki)
 - [Features](https://github.com/richbl/go-distributed-motion-s3/wiki/features)
 - [Rationale](https://github.com/richbl/go-distributed-motion-s3/wiki/rationale)
