@@ -6,6 +6,7 @@
 - [Components](https://github.com/richbl/go-distributed-motion-s3/wiki/Components)
 - [Architecture](https://github.com/richbl/go-distributed-motion-s3/wiki/Architecture)
 - [How DMS<sup>3</sup> Works](https://github.com/richbl/go-distributed-motion-s3/wiki/How-DMS3-Works)
+- [Requirements](https://github.com/richbl/go-distributed-motion-s3/wiki/Requirements)
 
 
 ## DMS<sup>3</sup> Release News
