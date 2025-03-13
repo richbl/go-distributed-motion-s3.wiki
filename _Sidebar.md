@@ -31,10 +31,6 @@
 - [Appendix A: Managing Motion Capture Files](https://github.com/richbl/go-distributed-motion-s3/wiki/Appendix-A-Managing-Motion-Capture-Files)
 - [Appendix B: Running **DMS<sup>3</sup>** with Less Smart Device Clients (LSDCs)](https://github.com/richbl/go-distributed-motion-s3/wiki/Appendix-B-Running-DMS3-with-Less-Smart-Device-Clients)
 
-## FAQ
-
-- [Frequently Asked Questions](https://github.com/richbl/go-distributed-motion-s3/wiki/FAQ)
-
 ## Roadmap
 
 - [Roadmap](https://github.com/richbl/go-distributed-motion-s3/wiki/Roadmap)
