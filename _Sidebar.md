@@ -25,10 +25,6 @@
 
 - [Roadmap](https://github.com/richbl/go-distributed-motion-s3/wiki/Roadmap)
 
-## Acknowledgements
-
-- [Acknowledgements](https://github.com/richbl/go-distributed-motion-s3/wiki/Acknowledgements)
-
 ## License
 
 - [License](https://github.com/richbl/go-distributed-motion-s3/wiki/License)
