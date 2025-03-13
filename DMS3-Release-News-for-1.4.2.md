@@ -1,5 +1,3 @@
-## New for Release 1.4.2
-
 This release makes several minor security, component, and environment updates, including:
 
 - Security update: bump to [golang.org/x/crypto](https://github.com/golang/crypto) package from 0.1.0 to 0.17.0
