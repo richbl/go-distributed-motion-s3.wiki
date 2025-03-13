@@ -1,5 +1,3 @@
-## **DMS<sup>3</sup>** Release News
-
 ### New for Release 1.4.2
 
 This release makes several minor security, component, and environment updates, including:
