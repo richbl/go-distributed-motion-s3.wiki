@@ -1,5 +1,3 @@
-This document describes how to compile and install the **Distributed Motion Surveillance Security System (DMS<sup>3</sup>)** from the **DMS<sup>3</sup>** project sources.
-
 These are the steps needed to install the various components of the **DMS<sup>3</sup>** project:
 
 1. Download the **DMS<sup>3</sup>** sources from this project
