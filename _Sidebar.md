@@ -11,6 +11,7 @@
 
 ## DMS<sup>3</sup> Release Notes
 
+- [New for Release 1.4.6](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-Notes-for-1.4.6)
 - [New for Release 1.4.5](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-Notes-for-1.4.5)
 - [New for Release 1.4.4](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-Notes-for-1.4.4)
 - [New for Release 1.4.3](https://github.com/richbl/go-distributed-motion-s3/wiki/DMS3-Release-Notes-for-1.4.3)
